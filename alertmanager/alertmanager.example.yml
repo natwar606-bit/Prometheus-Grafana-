@@ -1,0 +1,8 @@
+route:
+  receiver: telegram
+
+receivers:
+  - name: telegram
+    telegram_configs:
+      - bot_token: "PASTE_TOKEN_HERE"
+        chat_id: 0
