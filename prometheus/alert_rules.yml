@@ -16,3 +16,13 @@ groups:
           severity: warning
         annotations:
           summary: "VM ki RAM 90% se upar hai"
+
+  - name: website-alerts
+    rules:
+      - alert: WebsiteDown
+        expr: probe_success == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "{{ $labels.instance }} khul nahi rahi"
