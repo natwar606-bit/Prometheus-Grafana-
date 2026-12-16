@@ -9,7 +9,7 @@ Group=alertmanager
 Type=simple
 ExecStart=/usr/local/bin/alertmanager \
   --config.file=/etc/alertmanager/alertmanager.yml \
-  --storage.path=/var/lib/alertmanager
+  --storage.path=/var/lib/alertmanager --web.listen-address=127.0.0.1:9093 --cluster.listen-address=
 
 [Install]
 WantedBy=multi-user.target
